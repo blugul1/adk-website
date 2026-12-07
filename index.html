@@ -694,6 +694,7 @@ html[lang=en] .hbook .cover .bsub{line-height:1.6}
 
 <!-- HERO -->
 <div class="hero" id="home">
+ <span class="lblob lb-h1" aria-hidden="true"></span><span class="lblob lb-h2" aria-hidden="true"></span>
  <div class="wrap">
   <div>
    <div class="eyebrow" data-ur="انجمن دخترانِ کشمیر · میرپور، آزاد کشمیر" data-en="Anjuman Dukhtaran-e-Kashmir · Mirpur, Azad Kashmir">انجمن دخترانِ کشمیر · میرپور، آزاد کشمیر</div>
@@ -815,6 +816,7 @@ html[lang=en] .hbook .cover .bsub{line-height:1.6}
 
 <!-- COURSES -->
 <section id="courses">
+ <span class="lblob lb-courses" aria-hidden="true"></span>
  <div class="wrap">
   <div class="sec-head">
    <div class="k" data-ur="تربیت و مہارت" data-en="Training &amp; Skills">تربیت و مہارت</div>
@@ -842,6 +844,7 @@ html[lang=en] .hbook .cover .bsub{line-height:1.6}
 
 <!-- HALIMA SADIA BOOKS -->
 <section id="books">
+ <span class="lblob lb-books" aria-hidden="true"></span>
  <div class="wrap">
   <div class="sec-head">
    <div class="k" data-ur="مطالعہ و رہنمائی" data-en="Reading &amp; Guidance">مطالعہ و رہنمائی</div>
@@ -883,6 +886,7 @@ html[lang=en] .hbook .cover .bsub{line-height:1.6}
 
 <!-- IMPACT -->
 <section id="impact" class="impact">
+ <span class="lblob lb-impact" aria-hidden="true"></span>
  <div class="wrap">
   <div class="sec-head reveal">
    <div class="k" data-ur="اعداد سے آگے" data-en="Beyond Numbers">اعداد سے آگے</div>
@@ -923,6 +927,7 @@ html[lang=en] .hbook .cover .bsub{line-height:1.6}
 
 <!-- GET INVOLVED -->
 <section id="involve" class="inv">
+ <span class="lblob lb-involve" aria-hidden="true"></span>
  <div class="wrap">
   <div class="sec-head reveal">
    <div class="k" data-ur="آپ کا کردار" data-en="Your Part">آپ کا کردار</div>
@@ -2046,6 +2051,97 @@ header{background:rgba(247,227,225,.97)!important}
 .phero{background:linear-gradient(135deg,#520C0B,#7A2230 55%,#9C4A54)}
 /* footer: rose rule along the top */
 footer{border-top:5px solid #D8B5B2}
+</style>
+<style>
+/* ===== v7.0 LIQUID PEARL (2026-12-08): iridescent liquid-glass feel, visual layer only ===== */
+:root{
+ --lblob-bg:
+  radial-gradient(circle at 30% 22%,rgba(255,255,255,.95),rgba(255,255,255,0) 42%),
+  radial-gradient(circle at 78% 28%,rgba(191,227,242,.80),rgba(191,227,242,0) 56%),
+  radial-gradient(circle at 22% 78%,rgba(217,198,242,.75),rgba(217,198,242,0) 56%),
+  radial-gradient(circle at 82% 84%,rgba(244,223,158,.70),rgba(244,223,158,0) 52%),
+  conic-gradient(from 210deg at 50% 50%,#F6C6D8,#EFA8C8,#D9C6F2,#BFE3F2,#F4DF9E,#F6C6D8);
+}
+/* page ground: soft pink to rose to cream liquid gradient under the existing washes */
+body{background:
+ radial-gradient(900px 580px at 88% -4%,rgba(239,168,200,.50),rgba(239,168,200,0) 62%),
+ radial-gradient(840px 640px at -8% 104%,rgba(244,223,158,.32),rgba(244,223,158,0) 62%),
+ radial-gradient(780px 560px at 52% 55%,rgba(191,227,242,.16),rgba(191,227,242,0) 65%),
+ linear-gradient(180deg,#F9D7E4 0%,#F6C6D8 34%,#F9D7E4 58%,#FBEDEC 78%,#FBF6EC 100%)!important;
+ overflow-x:clip}
+/* fixed ambient blobs recoloured to the pearl palette */
+.b1{background:rgba(239,168,200,.34)}
+.b2{background:rgba(217,198,242,.30)}
+.b4{background:rgba(191,227,242,.30)}
+.b5{background:rgba(244,223,158,.30)}
+.b6{background:rgba(246,198,216,.50)}
+/* floating liquid-glass blobs: layered pearl gradients, organic shape, glossy spot, soft shadow beneath */
+.lblob{position:absolute;pointer-events:none;z-index:1;border-radius:58% 42% 55% 45%/52% 56% 44% 48%;
+ background:var(--lblob-bg);
+ filter:blur(2px);
+ box-shadow:inset 0 -20px 34px rgba(216,140,180,.35),inset 0 16px 26px rgba(255,255,255,.65),inset -10px -8px 24px rgba(191,227,242,.35);
+ animation:lblobFloat 14s ease-in-out infinite alternate}
+.lblob::after{content:"";position:absolute;left:10%;right:10%;bottom:-20%;height:24%;border-radius:50%;
+ background:radial-gradient(ellipse at center,rgba(156,74,84,.32),rgba(156,74,84,0) 70%);filter:blur(10px)}
+@keyframes lblobFloat{from{transform:translate(0,0) rotate(-2deg)}to{transform:translate(14px,-18px) rotate(3deg)}}
+/* hero blobs: at the panel edges, over the photo wash but behind the content */
+.lb-h1{width:330px;height:305px;top:-80px;inset-inline-end:-70px;opacity:.85}
+.lb-h2{width:235px;height:218px;bottom:6%;inset-inline-start:-64px;opacity:.8;animation-duration:17s;animation-delay:-6s}
+/* section blobs: sections become positioning contexts, content stays above */
+#courses,#books,#impact,#involve{position:relative;overflow:clip}
+#courses .wrap,#books .wrap,#impact .wrap,#involve .wrap{position:relative;z-index:2}
+.lb-courses{width:275px;height:255px;top:26px;inset-inline-end:-72px;opacity:.75;animation-duration:15s;animation-delay:-3s}
+.lb-books{width:265px;height:245px;bottom:36px;inset-inline-start:-78px;opacity:.75;animation-duration:16s;animation-delay:-8s}
+.lb-impact{width:255px;height:238px;top:18px;inset-inline-start:-70px;opacity:.7;animation-duration:13s;animation-delay:-5s}
+.lb-involve{width:260px;height:242px;bottom:28px;inset-inline-end:-72px;opacity:.7;animation-duration:18s;animation-delay:-10s}
+/* program page headers: one pearl blob in every .phero, behind the text */
+.phero::before{content:"";position:absolute;width:305px;height:282px;top:-95px;inset-inline-end:-72px;z-index:1;pointer-events:none;
+ border-radius:58% 42% 55% 45%/52% 56% 44% 48%;background:var(--lblob-bg);opacity:.45;filter:blur(2px);
+ box-shadow:inset 0 -18px 30px rgba(216,140,180,.3),inset 0 14px 24px rgba(255,255,255,.6);
+ animation:lblobFloat 16s ease-in-out infinite alternate}
+/* hero glass panel: very slow iridescent sheen sweep; panel stays faint, blur stays off */
+.hero>.wrap>div:first-child{position:relative;overflow:hidden}
+.hero>.wrap>div:first-child::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+ background:linear-gradient(105deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.20) 48%,rgba(191,227,242,.16) 52%,rgba(255,255,255,0) 60%);
+ background-size:280% 100%;background-repeat:no-repeat;background-position:120% 0;
+ animation:heroSheen 16s ease-in-out infinite}
+@keyframes heroSheen{0%{background-position:120% 0}30%{background-position:-45% 0}100%{background-position:-45% 0}}
+/* cards as liquid glass: stronger translucency, top sheen, iridescent gradient border, pink-tinted depth */
+.prog,.ccard,.hbook,.book,.lcard,.stat,.val,.step,.faq details,.bookref,.gcard,.inc,.node,.docbox,.who,
+.pbody .inc,.pbody .node,.pbody .docbox,.pbody .val,.pbody .lcard,.pbody .bookref,.pbody .who{
+ background:
+  linear-gradient(180deg,rgba(255,255,255,.78),rgba(255,255,255,.14) 34%,rgba(255,255,255,0) 62%),
+  linear-gradient(135deg,rgba(255,246,248,.74),rgba(255,255,255,.40)) padding-box,
+  linear-gradient(135deg,rgba(239,168,200,.80),rgba(244,223,158,.75) 45%,rgba(191,227,242,.75)) border-box!important;
+ border:1px solid transparent!important;
+ -webkit-backdrop-filter:blur(18px) saturate(1.45)!important;backdrop-filter:blur(18px) saturate(1.45)!important;
+ box-shadow:0 22px 44px rgba(190,90,130,.17),0 6px 16px rgba(82,12,11,.08),inset 0 1px 0 rgba(255,255,255,.92)!important}
+/* breathing glow keyframes retinted pink to match */
+@keyframes cardGlow{
+ from{box-shadow:0 22px 44px rgba(190,90,130,.17),0 6px 16px rgba(82,12,11,.08),0 0 0 rgba(239,168,200,0)}
+ to{box-shadow:0 22px 44px rgba(190,90,130,.17),0 6px 16px rgba(82,12,11,.08),0 0 26px rgba(239,168,200,.42)}}
+@keyframes cardGlowHover{
+ from{box-shadow:0 26px 50px rgba(190,90,130,.22),0 8px 18px rgba(82,12,11,.10),0 0 0 1px rgba(239,168,200,.35),0 0 22px rgba(239,168,200,.40)}
+ to{box-shadow:0 30px 56px rgba(190,90,130,.25),0 10px 20px rgba(82,12,11,.12),0 0 0 1px rgba(239,168,200,.55),0 0 32px rgba(239,168,200,.55)}}
+/* buttons: glossy liquid top sheen, soft pink glow on hover; colours unchanged */
+.btn-green,.btn-maroon{background-image:linear-gradient(180deg,rgba(255,255,255,.38),rgba(255,255,255,.06) 48%,rgba(255,255,255,0) 72%)!important}
+.btn-green:hover,.btn-maroon:hover{box-shadow:0 14px 30px rgba(239,120,170,.48),0 6px 14px rgba(82,12,11,.18),inset 0 1px 0 rgba(255,255,255,.55)!important}
+/* kickers: small iridescent underline accent, pink to gold to soft blue */
+.sec-head .k{background-image:linear-gradient(90deg,#EFA8C8,#F4DF9E,#BFE3F2);background-repeat:no-repeat;background-size:64px 3px;background-position:50% 100%;padding-bottom:9px}
+/* mobile: blobs scale down, nothing spills sideways */
+@media(max-width:640px){
+ .lb-h1{width:195px;height:180px;top:-52px;inset-inline-end:-56px}
+ .lb-h2{width:150px;height:140px;inset-inline-start:-48px}
+ .lb-courses,.lb-books,.lb-impact,.lb-involve{width:175px;height:162px}
+ .lb-courses{inset-inline-end:-52px}
+ .lb-books{inset-inline-start:-56px}
+ .lb-impact{inset-inline-start:-50px}
+ .lb-involve{inset-inline-end:-52px}
+ .phero::before{width:210px;height:195px;top:-70px;inset-inline-end:-56px}
+}
+@media (prefers-reduced-motion:reduce){
+ .lblob,.phero::before,.hero>.wrap>div:first-child::after{animation:none}
+}
 </style>
 </body>
 </html>
